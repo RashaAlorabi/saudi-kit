@@ -20,7 +20,18 @@
     "arabic",
     "السعودية"
   ],
-  "author": "",
+  "author": {
+    "name": "RashaAlorabi",
+    "url": "https://github.com/RashaAlorabi"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RashaAlorabi/saudi-kit.git"
+  },
+  "homepage": "https://github.com/RashaAlorabi/saudi-kit#readme",
+  "bugs": {
+    "url": "https://github.com/RashaAlorabi/saudi-kit/issues"
+  },
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^26.6.11",
