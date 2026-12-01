@@ -25,7 +25,7 @@ export const SAUDI_BANKS: readonly SaudiBank[] = [
   { code: "15", nameEn: "Bank AlBilad", nameAr: "بنك البلاد", swift: "ALBISARI" },
   { code: "20", nameEn: "Riyad Bank", nameAr: "بنك الرياض", swift: "RIBLSARI" },
   { code: "30", nameEn: "Arab National Bank", nameAr: "البنك العربي الوطني", swift: "ARNBSARI" },
-  { code: "40", nameEn: "Samba Financial Group", nameAr: "مجموعة سامبا المالية", swift: "SAMBSARI", mergedInto: "10" },
+  { code: "40", nameEn: "Samba Financial Group", nameAr: "مجموعة سامبا المالية", swift: "NCBKSAJE", mergedInto: "10" },
   { code: "45", nameEn: "Saudi Awwal Bank (SAB)", nameAr: "البنك السعودي الأول", swift: "SABBSARI" },
   { code: "50", nameEn: "Alawwal Bank", nameAr: "البنك الأول", swift: "SABBSARI", mergedInto: "45" },
   { code: "55", nameEn: "Banque Saudi Fransi", nameAr: "البنك السعودي الفرنسي", swift: "BSFRSARI" },
