@@ -1,0 +1,42 @@
+{
+  "$comment": "Shared test cases. Every language port (TypeScript, Python, PHP) must pass all of them. حالات اختبار مشتركة لكل اللغات.",
+  "nationalId": [
+    { "input": "1012345672", "isValid": true, "type": "citizen" },
+    { "input": "1000000008", "isValid": true, "type": "citizen" },
+    { "input": "2109876546", "isValid": true, "type": "resident" },
+    { "input": "2100000005", "isValid": true, "type": "resident" },
+    { "input": "١٠١٢٣٤٥٦٧٢", "isValid": true, "type": "citizen" },
+    { "input": "101 234 5672", "isValid": true, "type": "citizen" },
+    { "input": "1012345673", "isValid": false, "error": "INVALID_CHECKSUM" },
+    { "input": "3012345672", "isValid": false, "error": "INVALID_PREFIX" },
+    { "input": "101234567", "isValid": false, "error": "INVALID_LENGTH" },
+    { "input": "10123456AB", "isValid": false, "error": "NOT_NUMERIC" },
+    { "input": "", "isValid": false, "error": "EMPTY" }
+  ],
+  "iban": [
+    { "input": "SA0380000000608010167519", "isValid": true, "bankCode": "80", "bankNameEn": "Al Rajhi Bank", "formatted": "SA03 8000 0000 6080 1016 7519" },
+    { "input": "sa03 8000 0000 6080 1016 7519", "isValid": true, "bankCode": "80", "bankNameEn": "Al Rajhi Bank", "formatted": "SA03 8000 0000 6080 1016 7519" },
+    { "input": "SA2305000068201234567000", "isValid": true, "bankCode": "05", "bankNameEn": "Alinma Bank", "formatted": "SA23 0500 0068 2012 3456 7000" },
+    { "input": "SA8510000012345678901234", "isValid": true, "bankCode": "10", "bankNameEn": "Saudi National Bank", "formatted": "SA85 1000 0012 3456 7890 1234" },
+    { "input": "SA2799000000000000000001", "isValid": true, "bankCode": "99", "bankNameEn": null, "formatted": "SA27 9900 0000 0000 0000 0001" },
+    { "input": "SA0480000000608010167519", "isValid": false, "error": "INVALID_CHECKSUM" },
+    { "input": "AE070331234567890123456", "isValid": false, "error": "INVALID_COUNTRY" },
+    { "input": "SA038000000060801016751", "isValid": false, "error": "INVALID_LENGTH" },
+    { "input": "SAXX80000000608010167519", "isValid": false, "error": "INVALID_FORMAT" },
+    { "input": "", "isValid": false, "error": "EMPTY" }
+  ],
+  "phone": [
+    { "input": "0501234567", "isValid": true, "e164": "+966501234567", "local": "0501234567" },
+    { "input": "501234567", "isValid": true, "e164": "+966501234567", "local": "0501234567" },
+    { "input": "+966 50 123 4567", "isValid": true, "e164": "+966501234567", "local": "0501234567" },
+    { "input": "966551234567", "isValid": true, "e164": "+966551234567", "local": "0551234567" },
+    { "input": "00966591234567", "isValid": true, "e164": "+966591234567", "local": "0591234567" },
+    { "input": "٠٥٠١٢٣٤٥٦٧", "isValid": true, "e164": "+966501234567", "local": "0501234567" },
+    { "input": "050-123-4567", "isValid": true, "e164": "+966501234567", "local": "0501234567" },
+    { "input": "0112345678", "isValid": false, "error": "INVALID_FORMAT" },
+    { "input": "05012345", "isValid": false, "error": "INVALID_FORMAT" },
+    { "input": "+971501234567", "isValid": false, "error": "INVALID_FORMAT" },
+    { "input": "05O1234567", "isValid": false, "error": "NOT_NUMERIC" },
+    { "input": "", "isValid": false, "error": "EMPTY" }
+  ]
+}
