@@ -17,6 +17,7 @@
     { "input": "SA0380000000608010167519", "isValid": true, "bankCode": "80", "bankNameEn": "Al Rajhi Bank", "formatted": "SA03 8000 0000 6080 1016 7519" },
     { "input": "sa03 8000 0000 6080 1016 7519", "isValid": true, "bankCode": "80", "bankNameEn": "Al Rajhi Bank", "formatted": "SA03 8000 0000 6080 1016 7519" },
     { "input": "SA2305000068201234567000", "isValid": true, "bankCode": "05", "bankNameEn": "Alinma Bank", "formatted": "SA23 0500 0068 2012 3456 7000" },
+    { "input": "SA0995000000001234567890", "isValid": true, "bankCode": "95", "bankNameEn": "Emirates NBD", "formatted": "SA09 9500 0000 0012 3456 7890" },
     { "input": "SA8510000012345678901234", "isValid": true, "bankCode": "10", "bankNameEn": "Saudi National Bank", "formatted": "SA85 1000 0012 3456 7890 1234" },
     { "input": "SA2799000000000000000001", "isValid": true, "bankCode": "99", "bankNameEn": null, "formatted": "SA27 9900 0000 0000 0000 0001" },
     { "input": "SA0480000000608010167519", "isValid": false, "error": "INVALID_CHECKSUM" },
